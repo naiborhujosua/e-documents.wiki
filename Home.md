@@ -12,9 +12,9 @@ This is the main feature of this application that will calculate all the informa
 
 ##Purposes of the Application 
 
-# 1. It reduces times for calculation of business trip documents.
-# 2. Making it easier for converting any business trip documents to PDF.
-# 3. It implements greener way from by not using too many the paper if there are any mistakes from administrator in calculation of business trip documents.
+1. It reduces times for calculation of business trip documents.
+2. Making it easier for converting any business trip documents to PDF.
+3. It implements greener way from by not using too many the paper if there are any mistakes from administrator in calculation of business trip documents.
 
 ##Language Used
 
