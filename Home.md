@@ -1,4 +1,3 @@
-Welcome to the e-documents wiki!
 **Purposes of the Application**
 1. It reduces times for calculation of business trip documents.
 2. Making it easier for converting any business trip documents to PDF.
