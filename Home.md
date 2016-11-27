@@ -1,3 +1,5 @@
+##Features
+
 # 1. Input Activity
 On the first feature called input activities, the administrator can do some things such as adding new activity about the business trip documens. There are 4 components that should be entered such as activity number, year, name of activity, place. 
 # 2.  Data of Employeer 
